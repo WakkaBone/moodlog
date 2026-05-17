@@ -1,0 +1,21 @@
+{
+  "name": "moodlog",
+  "version": "1.0.0",
+  "description": "A tiny CLI mood tracker",
+  "main": "dist/index.js",
+  "bin": {
+    "moodlog": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["cli", "mood", "tracker"],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  }
+}
